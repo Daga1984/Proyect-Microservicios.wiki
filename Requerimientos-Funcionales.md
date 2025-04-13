@@ -1,4 +1,4 @@
-**1. Requerimientos Funcionales **
+1. Requerimientos Funcionales 
 
 *El sistema debe permitir registrar productos con nombre, código, precio unitario y cantidad.
 *El sistema debe permitir consultar productos existentes.
