@@ -1,6 +1,6 @@
-_Servicios desarrollados:_
+**Servicios desarrollados:**
 
-_*product-service (Node.js)_
+**product-service (Node.js)**
 
    index.js, products.js, products.json
 
@@ -8,7 +8,7 @@ _*product-service (Node.js)_
    
    Invoca el microservicio Python vía HTTP para actualizar valor_total
 
-_*calc-service (Python)_
+**calc-service (Python)**
 
    main.py
    
