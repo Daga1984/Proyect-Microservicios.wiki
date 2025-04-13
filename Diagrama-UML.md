@@ -1,4 +1,4 @@
-Descripción del Diagrama:
+**Descripción del Diagrama:**
 
 Clase Producto
 
@@ -12,7 +12,7 @@ Clase Producto
 
 *valor_total
 
-Servicios:
+**Servicios:**
 
 *product-service (Node.js): maneja los productos
 
