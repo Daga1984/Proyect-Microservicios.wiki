@@ -1,4 +1,4 @@
-3.Historias de Usuario
+**3. Historias de Usuario**
 
 1.Como usuario, quiero registrar nuevos productos para mantener actualizado mi inventario.
 
