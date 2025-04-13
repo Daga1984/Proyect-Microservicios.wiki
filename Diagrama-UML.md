@@ -13,7 +13,9 @@ Clase Producto
 *valor_total
 
 Servicios:
+
 *product-service (Node.js): maneja los productos
+
 *calc-service (Python): realiza el cálculo del valor total
 
 Flujo:
