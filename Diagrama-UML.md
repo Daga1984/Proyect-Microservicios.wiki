@@ -2,15 +2,15 @@ Descripción del Diagrama:
 
 Clase Producto
 
-nombre
+*nombre
 
-código
+*código
 
-precio_unitario
+*precio_unitario
 
-cantidad_disponible
+*cantidad_disponible
 
-valor_total
+*valor_total
 
 Servicios:
 product-service (Node.js): maneja los productos
