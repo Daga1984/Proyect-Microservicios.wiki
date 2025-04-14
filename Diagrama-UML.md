@@ -1,3 +1,6 @@
+![diagrama](https://github.com/user-attachments/assets/387c9fd9-9695-462e-9150-34efd7318114)
+
+
 **Descripción del Diagrama:**
 
 Clase Producto
